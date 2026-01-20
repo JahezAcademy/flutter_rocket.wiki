@@ -60,5 +60,10 @@ RocketView(
 - **CPU Savings**: Less work for the Flutter framework to diff the widget tree.
 - **Battery Efficiency**: Lower energy consumption by minimizing rendering work.
 
+## Relationship with Automatic Bubbling
+Selective Rebuilds used in conjunction with [**Automatic Bubbling**](Automatic-Bubbling) provide the ultimate performance strategy:
+- **Bubbling** ensures the parent (like a list) knows an item changed.
+- **Selective Rebuilds** ensure that only the specific property inside that item is redrawn, rather than the entire list entry.
+
 ## Pro Tip
 Using **Rocket CLI** version 1.1.0 or higher will automatically generate the `updateFields` logic for you, making this optimization effortless.
