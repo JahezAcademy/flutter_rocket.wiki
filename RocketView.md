@@ -26,7 +26,6 @@ RocketView(
 - `onError`: (Optional) Custom widget to show on `failed`. Receives the exception and a reload function.
 - `callType`: Determines when `fetch` is called:
     - `CallType.callIfModelEmpty`: Only fetch if `model.all` is empty.
-    - `CallType.callAsStream`: Repeatedly fetch data every `secondsOfStream`.
     - `CallType.callAsFuture`: Always fetch when the widget is initialized.
 
 ## Performance Optimization
